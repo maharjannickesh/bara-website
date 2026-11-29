@@ -146,6 +146,7 @@ mark{background:var(--orange);color:var(--brown);padding:0 .12em;border-radius:.
 .support-head a{font-weight:700}
 .faqs{display:flex;flex-direction:column;gap:10px}
 .faqs h2{margin:0 0 6px;font-size:24px}
+.faq-more{margin:10px 0 0;font-size:17px;font-weight:700}
 details{background:var(--surface);border-radius:14px;padding:18px 20px}
 summary{cursor:pointer;font-weight:700;font-size:17px}
 details p{margin:12px 0 0;font-size:16px;line-height:1.55;color:var(--text2)}
