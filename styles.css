@@ -127,7 +127,8 @@ mark{background:var(--orange);color:var(--brown);padding:0 .12em;border-radius:.
 .closing h2{margin:0;font-size:clamp(52px,10vw,136px);line-height:.94;letter-spacing:-0.055em;font-weight:800;max-width:11ch;text-wrap:balance}
 .soon-pill{padding:14px 24px;border-radius:999px;background:var(--text);color:var(--bg);font-weight:700;font-size:17px}
 .store-row{display:flex;flex-direction:column;align-items:center;gap:14px}
-.store-btn{text-decoration:none;padding:16px 28px;background:#2E8B5E;color:#fff}
+.store-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:320px;max-width:100%;box-sizing:border-box;text-decoration:none;padding:16px 28px;background:#2E8B5E;color:#fff}
+.store-ic{width:22px;height:22px;flex:none}
 .store-btn:hover{color:#fff;background:#267A52}
 .pill a{color:inherit;text-underline-offset:3px}
 
